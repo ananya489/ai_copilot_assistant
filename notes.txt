@@ -1,0 +1,99 @@
+tools:
+-kubernetes
+-griphana
+-Promthesis
+-AWS deployment
+
+
+LLMOPS:
+
+-llmops is the engineering discipline of building ,deploying ,monitoring
+evaluating and continously improving application that are powerd by LLMs.
+
+MLOPS-focuses on managing machine learning models and lifecycle
+LLMOPS-extends the lifecycle to application involving LLMs ,prompts ,RAGs,agents,embeddings and model APIs
+
+Expectations:
+-build production ready llm application using APIs ,open source  models and RAGs
+-Versions and manage prompts ,datasets,models and application configuration
+-Evaluate LLm output for connectness, relevance , hallucination and safety
+-Deploy llm application using Docker, AWS and kubernetes
+-Monitor latency , token usage , costs ,errors , and user feedback
+-Implement security controls , guardrails , and data privacy protections
+-Automate the evaluation,deployment and model or prompts updates through CI/CD.
+
+LLMOPS lifecycle and architecture :
+1. build
+-Data ,prompts ,models,RAGs ,agents
+2.Test and Evaluate
+-Dataset ,Qualtiy metrics , Safety ,Regression tests
+3.Deploy 
+-CI/CD, Docker,cloud,kubernetes,API gateway
+4.Monitor
+-Traces,Qualtiy check , Latency ,cost
+5.CI-continous improvement
+-Fix failures ,Improve projects , re-Evaluate
+
+LLMOPS architecture:
+
+Frontend/Client
+-React,Next.js
+    |
+    |
+application API
+-Fastapi ,Auth ,Rate limits
+    |
+    |
+LLM Workflow
+prompts,Rag ,agents
+    |
+    |
+Data layer
+Documents ,vectordb,cache
+    |
+    |   
+Model layer
+GeminiApi,A maxon Bedrock ,open source models
+
+1. Start- Python , Fastapi, Pydantic ,Gemini ,Langchain ,Langgraph
+2.Evaluation and testing - Deepeval , Ragas , Promptfoo , Pytest 
+3. Tracing and observability -Langfuse, Langsmith , MLFlow,OpenTelemetry ,Promthues, Graphana
+4.Data and RAG-postgreSQL, pgvector, qdrant ,s3,Redis,embedding api
+5.Deployment and Automation -Docker ,Github actions ,AWS,ECR,ECS,EKS,EC2,Terraform
+6.Security & Governace -AWS IAM,PII masking ,guardrails audit logs
+
+Projects:
+Begineers
+production-ready LLM API
+-build a fastapi application that uses and llm to summarise , classify requests and generate structured responses
+Skills:Pydantic ,Fastapi ,retries , rate limiting , token usage logging ,Docker and unit testing
+
+Intermediate
+1.Enterprise RAG Knowledge Assistant
+-Create a chatbot that answers question from a company document with citation , and source reference 
+Skills:
+Ingestion Pipeline , chunking , Embedding , vectordb ,retrieval eval
+2. LLM evaluation and Observability Platform 
+-Build and eval  pipeline that compares prompt and model versions , track failures and produce quality and cost reports 
+Skills:Langfuse ,MLFLOW ,Ragas, evaluation datasets ,traces , token accounting
+
+Advanced;
+1.Agentic customer support copilot
+-Build an agent that searches Knowledge base ,check order information , prepares a response and escalate complex cases for human approval
+Skills:Langgraph , Tool calling ,state management ,retries , momory ,human-in-the-loop,Agent tracing and tool failure recovery.
+
+=============================================***====================================================
+
+AI support copilot
+-Lightweight  support Assistant for a fictional e-comm company
+Tech Stack:
+UI-Streamlit
+LLM-Gemini
+RAG-Langchain
+Vector DB-FAISS
+Evaluation -ragas+Pytest
+Observability-Langfuse
+Containerisation-Docker
+Version control-Github
+
+
